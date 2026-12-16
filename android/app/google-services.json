@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "397924414746",
+    "project_id": "app-snake-case",
+    "storage_bucket": "app-snake-case.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:397924414746:android:415f3bf240dea3f8fe68a3",
+        "android_client_info": {
+          "package_name": "com.example.app_snake_case"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBKO1whRpXKW3KgjYHYt4EusByefGWEEo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
